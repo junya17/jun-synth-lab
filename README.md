@@ -7,6 +7,10 @@ JUN Synth Lab explores the mathematical foundations of
 sound synthesis, harmonic analysis, digital filtering,
 and audio signal processing.
 
+**Explore sound from oscillator to spectrum**: generate waveforms, combine detuned voices, apply digital filtering, and export audio for offline experiments.
+
+Start with the [Quick Start](#quick-start) to create a filtered supersaw WAV, or reproduce the [research figures](#reproduce-research-figures) to explore the signal visually. This release focuses on offline mono synthesis, not a real-time instrument or DAW plugin.
+
 ## Signal Analysis
 
 ![Digital Signal Analysis](docs/images/signal_analysis.png)
@@ -110,3 +114,9 @@ MIT. See [LICENSE](LICENSE) for details.
 Junya Taniguchi
 
 https://github.com/junya17
+
+## Feedback and related projects
+
+Bug reports, reproducible experiments and technical feedback are welcome via [GitHub Issues](https://github.com/junya17/jun-synth-lab/issues). Please avoid including private images, credentials, network identifiers or other sensitive data in public reports.
+
+Explore more technical projects on [Junya Taniguchi's GitHub profile](https://github.com/junya17).
